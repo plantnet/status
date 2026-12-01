@@ -2,86 +2,86 @@
   {
     "name": "Identification engine",
     "status": "up",
-    "updatedAt": "2026-12-01T07:20:59Z"
+    "updatedAt": "2026-12-01T08:18:41Z"
   },
   {
     "name": "PlantNet App API observations feed LOGGED IN",
     "status": "up",
-    "updatedAt": "2026-12-01T07:19:25Z"
+    "updatedAt": "2026-12-01T08:19:05Z"
   },
   {
     "name": "PlantNet App API observations feed",
     "status": "up",
-    "updatedAt": "2026-12-01T07:20:21Z"
+    "updatedAt": "2026-12-01T08:20:06Z"
   },
   {
     "name": "Image server",
     "status": "up",
-    "updatedAt": "2026-12-01T07:19:51Z"
+    "updatedAt": "2026-12-01T08:19:34Z"
   },
   {
     "name": "PlantNet App Web",
     "status": "up",
-    "updatedAt": "2026-12-01T07:19:30Z"
+    "updatedAt": "2026-12-01T08:19:14Z"
   },
   {
     "name": "Image geo.plantnet.org",
     "status": "up",
-    "updatedAt": "2026-12-01T07:19:07Z"
+    "updatedAt": "2026-12-01T08:18:50Z"
   },
   {
     "name": "API (my.plantnet.org)",
     "status": "up",
-    "updatedAt": "2026-12-01T07:19:34Z"
+    "updatedAt": "2026-12-01T08:19:16Z"
   },
   {
     "name": "API (my.plantnet.org) identify",
     "status": "up",
-    "updatedAt": "2026-12-01T07:17:18Z"
+    "updatedAt": "2026-12-01T08:16:57Z"
   },
   {
     "name": "GeoPlantNet API",
     "status": "up",
-    "updatedAt": "2026-12-01T07:20:52Z"
+    "updatedAt": "2026-12-01T08:10:39Z"
   },
   {
     "name": "GeoPlantNet website",
     "status": "up",
-    "updatedAt": "2026-12-01T07:17:57Z"
+    "updatedAt": "2026-12-01T08:17:40Z"
   },
   {
     "name": "maps.plantnet.org",
     "status": "up",
-    "updatedAt": "2026-12-01T07:15:53Z"
+    "updatedAt": "2026-12-01T08:15:25Z"
   },
   {
     "name": "Identification engine via GitHub",
-    "status": "down",
-    "updatedAt": "2026-12-01T07:20:21Z"
+    "status": "up",
+    "updatedAt": "2026-12-01T08:20:01Z"
   },
   {
     "name": "Identification engine via BS ",
     "status": "up",
-    "updatedAt": "2026-12-01T07:06:47Z"
+    "updatedAt": "2026-12-01T08:06:21Z"
   },
   {
     "name": "Identification engine via Canada",
     "status": "up",
-    "updatedAt": "2026-12-01T07:18:26Z"
+    "updatedAt": "2026-12-01T08:18:15Z"
   },
   {
     "name": "PlantNet API /models",
     "status": "up",
-    "updatedAt": "2026-12-01T06:29:57Z"
+    "updatedAt": "2026-12-01T07:29:43Z"
   },
   {
     "name": "DataStore bourbonais",
     "status": "up",
-    "updatedAt": "2026-12-01T07:20:09Z"
+    "updatedAt": "2026-12-01T08:19:41Z"
   },
   {
     "name": "wordpress",
     "status": "up",
-    "updatedAt": "2026-12-01T07:07:48Z"
+    "updatedAt": "2026-12-01T08:07:32Z"
   }
 ]
