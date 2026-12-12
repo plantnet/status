@@ -1,13 +1,13 @@
 {
-    "updatedAt": "2026-12-04T06:19:13.612Z",
+    "updatedAt": "2026-12-12T06:20:14.207Z",
     "android": {
-        "alpha": "5000210",
-        "beta": null,
+        "alpha": null,
+        "beta": "5000210",
         "production": "5000207"
     },
     "ios": {
         "alpha": "5000209",
-        "beta": "5000207",
-        "production": "5000204"
+        "beta": null,
+        "production": "5000207"
     }
 }
