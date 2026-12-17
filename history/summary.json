@@ -2,52 +2,52 @@
   {
     "name": "Identification engine",
     "status": "up",
-    "updatedAt": "2026-12-17T10:09:52Z"
+    "updatedAt": "2026-12-17T10:13:51Z"
   },
   {
     "name": "PlantNet App API observations feed LOGGED IN",
     "status": "up",
-    "updatedAt": "2026-12-17T10:09:24Z"
+    "updatedAt": "2026-12-17T10:13:23Z"
   },
   {
     "name": "PlantNet App API observations feed",
     "status": "up",
-    "updatedAt": "2026-12-17T10:08:33Z"
+    "updatedAt": "2026-12-17T10:14:31Z"
   },
   {
     "name": "Image server",
-    "status": "down",
-    "updatedAt": "2026-12-17T10:09:12Z"
+    "status": "up",
+    "updatedAt": "2026-12-17T10:15:09Z"
   },
   {
     "name": "PlantNet App Web",
     "status": "up",
-    "updatedAt": "2026-12-17T10:09:54Z"
+    "updatedAt": "2026-12-17T10:13:53Z"
   },
   {
     "name": "Image geo.plantnet.org",
-    "status": "down",
-    "updatedAt": "2026-12-17T10:07:51Z"
+    "status": "up",
+    "updatedAt": "2026-12-17T10:13:49Z"
   },
   {
     "name": "API (my.plantnet.org)",
     "status": "up",
-    "updatedAt": "2026-12-17T10:09:16Z"
+    "updatedAt": "2026-12-17T10:13:14Z"
   },
   {
     "name": "API (my.plantnet.org) identify",
     "status": "up",
-    "updatedAt": "2026-12-17T10:08:22Z"
+    "updatedAt": "2026-12-17T10:13:19Z"
   },
   {
     "name": "GeoPlantNet API",
     "status": "up",
-    "updatedAt": "2026-12-17T10:05:30Z"
+    "updatedAt": "2026-12-17T10:10:28Z"
   },
   {
     "name": "GeoPlantNet website",
     "status": "up",
-    "updatedAt": "2026-12-17T10:09:37Z"
+    "updatedAt": "2026-12-17T10:14:32Z"
   },
   {
     "name": "maps.plantnet.org",
@@ -57,7 +57,7 @@
   {
     "name": "Identification engine via GitHub",
     "status": "up",
-    "updatedAt": "2026-12-17T09:41:34Z"
+    "updatedAt": "2026-12-17T10:11:30Z"
   },
   {
     "name": "Identification engine via BS ",
@@ -82,6 +82,6 @@
   {
     "name": "wordpress",
     "status": "up",
-    "updatedAt": "2026-12-17T09:14:45Z"
+    "updatedAt": "2026-12-17T10:14:39Z"
   }
 ]
